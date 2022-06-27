@@ -9,5 +9,27 @@ This service is responsible for handling administrative commands. All old comman
 * `./resetminutes`: Sets how many minutes remain until reset. This replaces the current value, meaning that a new timer is set, and minutes are not added to the old timer.
 * `./uptime`: Displays a combat log message to the caller stating how long the server has been up.
 * `./serverpanel`: Not yet supported. Will bring up a NUI window that will allow authorized users (DMs, Developers) to perform administrative functions.
-* `./shutdown`: Shuts down the server. Restricted to DM use only.
+* `./shutdown`: Shuts down the server. Restricted to DM use only. Will be extended to support developers and playerside DMs at a later point.
 ### Adding New Commands
+Adding new commands is done by creating a C# class in Amia.System that specifies a [Service Binding](https://nwn-dotnet.github.io/Anvil/classAnvil_1_1Services_1_1ServiceBindingAttribute.html) to `IChatCommand`, as well as implementing `IChatCommand`. New commands should be placed in a directory and namespace relevant to their function. An example can be seen below:
+
+```c#
+using Amia.Reset.Commands;
+using Amia.System.Services;
+using Anvil.API;
+using Anvil.Services;
+
+namespace Amia.System.Commands.Reset;
+
+[ServiceBinding(typeof(IChatCommand))]
+public class ResetTime : IChatCommand
+{
+    public string Command => "./uptime";
+
+    public void ExecuteCommand(NwPlayer caller, string message)
+    {
+        caller.SendServerMessage($"Uptime: {(int) ResetTimeKeeperSingleton.Instance.Uptime() / 3600} hours.");
+    }
+}
+```
+Note how `./uptime` is housed alongside Reset command classes. This will allow for orderly and easily maintainable code as Amia's tooling continues to grow.
