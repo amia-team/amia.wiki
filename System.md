@@ -1,7 +1,7 @@
 # Introduction
 The System plugin can be found by clicking [here](https://github.com/cltalmadge/Amia.System). The system plugin encompasses all services related to startup and shutdown, as well as services related to major module events. Essentially, services made for core system functionality outside of gameplay should be implemented here.
 
-## Player List Service
+## Webhook Service
 Housed in `Amia.System.Services.JoinWebhookService`, this service dispatches scheduled Http Post requests to a discord webhook that is configured in the server's .env file. These scheduled requests are made using the [Scheduler Service](https://nwn-dotnet.github.io/Anvil/classAnvil_1_1Services_1_1SchedulerService.html) in NWN.Anvil's API.
 ## Chat Service
 This service is responsible for handling administrative commands. All old commands will eventually be replaced with these commands, removing the need to use `/s f_function` to invoke a command.
@@ -34,3 +34,5 @@ public class ResetTime : IChatCommand
 ```
 Note how `./uptime` is housed alongside Reset command classes. Housing commands in a way that reflects their use will allow for orderly and easily maintainable code. Every chat command implements `ExecuteCommand` due to implementing `IChatCommand`. `caller` is always a `NwPlayer`, which despite its name can also be a DM or Player DM. `message` is the exact chat message that the `caller` sent in-game.
 
+## Reset Service
+The Reset service is responsible for tracking how long it has been since the server started. Reset service notifies all players of how long they have until reset while also being responsible for booting all players once the timer is up.
