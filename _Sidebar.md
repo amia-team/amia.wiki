@@ -1,5 +1,5 @@
 ## System Design
-* [Economy]()
+* [Economy](Economy)
 
 * [Warlock]()
 
