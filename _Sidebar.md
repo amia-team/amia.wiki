@@ -1,7 +1,7 @@
 ## System Design
-* [Economy](www.example.com)
+* [Economy]()
 
-* [Warlock](www.example.com)
+* [Warlock]()
 
 ## Custom Content
 ## Other Resources
