@@ -32,4 +32,5 @@ public class ResetTime : IChatCommand
     }
 }
 ```
-Note how `./uptime` is housed alongside Reset command classes. This will allow for orderly and easily maintainable code as Amia's tooling continues to grow. Every chat command implements `ExecuteCommand` due to implementing `IChatCommand`. `caller` is always a `NwPlayer`, which despite its name can also be a DM or Player DM. `message` is the exact chat message that the `caller` sent in-game.
+Note how `./uptime` is housed alongside Reset command classes. Housing commands in a way that reflects their use will allow for orderly and easily maintainable code. Every chat command implements `ExecuteCommand` due to implementing `IChatCommand`. `caller` is always a `NwPlayer`, which despite its name can also be a DM or Player DM. `message` is the exact chat message that the `caller` sent in-game.
+
