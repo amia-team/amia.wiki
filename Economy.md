@@ -6,6 +6,8 @@ The Economy system is a composite of many smaller systems working in unison to g
 A discrete set of areas that are logically grouped together as a set.
 ### Entity
 A singular object that can have traits, ambitions, and schemes.
+### Economy
+A discrete set containing the overall economic statistics of one or more regions.
 ### Agent
 An Entity meant to represent individuals in the economy.
 ### Organization
