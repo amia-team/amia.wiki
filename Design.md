@@ -55,10 +55,23 @@ Design systems that encourage player interaction, collaboration, and shared expe
 Create mechanics that reinforce the idea of a living, breathing world that evolves with player actions. This pillar focuses on making the game world feel alive and responsive to player choices, enhancing the sense of immersion and consequence.
 
 1. Dynamic Economy System
+  * Add markets with rudimentary trade patterns to simulate the flow of goods to and from the island.
+  * Allow players to influence the market through trade, enterprises, production, and other activities.
 2. Evolving Settlements and Factions
+  * Design a system where player-driven factions can establish, grow, and manage settlements.
+  * Implement dynamic town progression that is impacted by player activity and contributions.
+  * Create opportunities for political maneuvering and diplomacy between settlements.
 3. Reactive Environment
+  * Allow spawns to vary more independently. This is to say, do not hardcode all populations and allow populations to change and vary depending on world events.
+  * Implement a weather manager/system that allows weather to be more consistent across regions to increase immersion.
+  * Explore the potential of seasonal events. i.e.: Seasonal events that affect ecology, environment, etc.
 4. Emergent Storylines
+  * Design systems that allow story events to occur dynamically from player actions and world events.
+  * Design and improve dynamic quests that adapt to the current world state.
+  * Implement a reputation system for NPCs and Factions that affects player interaction and certain quest availability.
 5. Resource Management
+  * Create systems where resources can be depleted and replenished over time. This adds stakes and encourages roleplay around availability of resources. Resources should be accessible, regardless, in some form or another, to avoid scenarios where factions and cliques gatekeep certain content.
+  * Implement regional variations in resource availability. This means that not all resources have the same amount or even access to the same resources. This encourages trade and other roleplay.
 6. Consequence-Driven World Events
   * Dungeon masters should have tools needed to develop major world events that occur as a result of cumulative player action.
   * Dungeon masters should have some kind of "story-manager" that they can add events to to create more fluidly occurring events like natural disasters, invasions, et al. This leans more on the human game master element and less on the procedural generation aspect. This would allow dungeon masters a framework to impact the economy and other systems without the concern of directly unbalancing things based on whim.
