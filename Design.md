@@ -1,5 +1,9 @@
 # WIP WIP WIP WIP
 
+# Disclaimer
+
+This is a living document. It is subject to the whims of the Amia Development Team and may not always reflect the current opinions or beliefs of Amia's staff.
+
 # Preamble about Present Day
 
 Amia is, at its core, a fantasy roleplaying sandbox. It is meant to provide a platform for individuals and groups alike to tell their character's stories within the framework of Amia's version of D&D 3.5.
@@ -27,3 +31,37 @@ From this, a designer can assume that Amia:
 ## The Reality
 
 The reality of the above will depend on who you ask. Without present data, it is not possible to do much more than speculate on the general opinions of the playerbase concerning certain systems and mechanics. Therefore, as designers, we must examine our current and desired systems against the core promise of Amia, which is: A persistent world roleplaying server.
+
+The goal of this design document is not necessarily to be critical of systems as they exist now. The goal of this document is to provide a more clinical undertone and approach to creating a more cohesive and consistent experience.
+
+# Design Pillars
+
+Some design pillars have been identified. These can be modified, added to, or changed later.
+
+## Pillar 1: Immersive Storytelling
+
+Focus on creating systems and mechanics that enhance the narrative experience and allow players to craft and live out their character's stories. This pillar emphasizes the importance of roleplaying and character development over pure mechanical progression.
+
+## Pillar 2: Flexible Character Development
+
+Provide tools and systems that allow players to explore and refine their character concepts over time. This pillar emphasizes the importance of adaptability in character growth, allowing players to adjust their paths based on in-game experiences and interactions.
+
+## Pillar 3: Community-Driven Progression
+
+Design systems that encourage player interaction, collaboration, and shared experiences. This pillar supports the idea of building a strong community within the game world, where player actions and choices have meaningful impacts on the server's evolving narrative.
+
+## Pillar 4: Persistent World Dynamics
+
+Create mechanics that reinforce the idea of a living, breathing world that evolves with player actions. This pillar focuses on making the game world feel alive and responsive to player choices, enhancing the sense of immersion and consequence.
+
+## Pillar 5 
+
+This pillar emphasizes designing systems that encourage players to think outside the box, create unique character concepts, and explore non-traditional roles and playstyles. It moves away from rigid class structures or predefined character archetypes, instead promoting a more fluid and diverse approach to character creation and development.
+
+Key aspects of this pillar could include:
+
+1. Flexible skill and ability systems that allow for unconventional character builds
+Mechanics that reward creative problem-solving in both combat and non-combat situations
+2. Support for a wide range of character concepts, including those that don't fit traditional RPG roles
+3. Systems that allow players to combine or modify existing abilities in unique ways
+4. Encouragement of roleplaying and story-driven character progression over purely mechanical advancement
