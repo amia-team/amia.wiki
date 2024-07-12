@@ -42,8 +42,6 @@ Some design pillars have been identified. These can be modified, added to, or ch
 
 Focus on creating systems and mechanics that enhance the narrative experience and allow players to craft and live out their character's stories. This pillar emphasizes the importance of roleplaying and character development over pure mechanical progression.
 
-# Pillar 1: Immersive Storytelling
-
 ### 1. Dynamic Narrative Systems
 - Implement an adaptive story engine that reacts to player choices and actions
 - Create branching storylines that allow for multiple outcomes based on player decisions
