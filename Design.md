@@ -45,37 +45,37 @@ Focus on creating systems and mechanics that enhance the narrative experience an
 ## Pillar 2: Community-Driven Progression
 
 Design systems that encourage player interaction, collaboration, and shared experiences. This pillar supports the idea of building a strong community within the game world, where player actions and choices have meaningful impacts on the server's evolving narrative.
-## 1. Collaborative Achievements
+### 1. Collaborative Achievements
 - Implement server-wide or faction-based goals that require collective effort
 - Create a system where group achievements unlock new content or features for all players
 - Design challenges that encourage players to work together across different character types and skill levels
 
-## 2. Social Influence System
+### 2. Social Influence System
 - Develop a reputation or influence system that reflects a character's standing in various communities
 - Allow players to gain unique abilities or access based on their social connections and reputation
 - Implement a system where player interactions can shape the social landscape of the game world
 
-## 3. Mentorship and Knowledge Sharing
+### 3. Mentorship and Knowledge Sharing
 - Create mechanics for experienced players to take on mentor roles for newer characters
 - Implement a system where teaching or assisting others provides tangible benefits to both parties
 - Design quest lines or events that require diverse groups to succeed
 
-## 4. Community Resource Management
+### 4. Community Resource Management
 - Develop systems for players to collectively manage and improve shared resources (e.g., towns, guilds)
 - Create interdependent roles within communities that encourage specialization and cooperation
 - Implement projects that require diverse skills and resources from multiple players
 
-## 5. Dynamic Faction System
+### 5. Dynamic Faction System
 - Design a flexible faction system where player-created groups can form, evolve, and compete
 - Implement mechanics for inter-faction diplomacy, alliances, and conflicts
 - Create a system where faction actions and decisions impact the game world
 
-## 6. Collaborative Crafting and Research
+### 6. Collaborative Crafting and Research
 - Develop systems that encourage players to work together on complex crafting or research projects
 - Implement shared progression in crafting or magical research that benefits entire communities
 - Create interdependencies in resource gathering and processing to foster economic cooperation
 
-## 7. Community-Driven Narratives
+### 7. Community-Driven Narratives
 - Design tools for players to collectively shape and progress server-wide storylines
 - Implement a system where player-driven events can become part of the game's lore
 - Create mechanics for players to propose and vote on future content or world changes
@@ -91,26 +91,26 @@ Design systems that encourage player interaction, collaboration, and shared expe
 
 Provide tools and systems that allow players to explore and refine their character concepts over time. This pillar emphasizes the importance of adaptability in character growth, allowing players to adjust their paths based on in-game experiences and interactions.
 
-1. Skill System
+### 1. Skill System
   * Allow skills to affect non-combat scenarios
   * Allow for skill synergies and combinations that encourage creative character builds
   * Allow skills to impact specializations
-2. Adaptive Specializations ("Jobs")
+### 2. Adaptive Specializations ("Jobs")
   * Design a system where characters can specialize in particular areas based on their experiences and actions in the game world
   * Allow for multiple specializations that can be developed simultaneously
   * Implement a way for characters to shift or adjust their specializations over time
-3. Experience-Driven Growth (Independent of NWN experience points)
+### 3. Experience-Driven Growth (Independent of NWN experience points)
   * Create a system where characters gain specific experience based on their actions and interactions in the world. This can replace DC items and other trivial things to encourage interaction between dungeon masters and players.
   * Implement a method for characters to learn new abilities or improve existing ones through in-game experiences and mentorship
   * Design quests or challenges that unlock unique character development options
-4. Narrative-Linked Progression
+### 4. Narrative-Linked Progression
   * Potentially develop a system where character progression is tied to personal story arcs and achievements.
   * Allow for character-defining moments that grant unique abilities (even if only cosmetic) or traits
   * Implement a way for players to set and work towards long-term character goals to allow players a clearer trajectory
-5. Multiclassing and Capstones
+### 5. Multiclassing and Capstones
   * Improve multiclass synergy where needed
   * Implement a system that rewards characters for developing diverse skill sets and focused skill sets alike
-6. Character Respecialization (Rebuilds)
+### 6. Character Respecialization (Rebuilds)
   * Develop a system that allows characters to respec or retrain certain aspects of their build
   * Implement this in a way that fits with the game's narrative (e.g., through specific quests or life-changing events)
   * Balance this feature to maintain character identity while allowing for adaptation
