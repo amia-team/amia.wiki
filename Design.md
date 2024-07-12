@@ -54,6 +54,15 @@ Design systems that encourage player interaction, collaboration, and shared expe
 
 Create mechanics that reinforce the idea of a living, breathing world that evolves with player actions. This pillar focuses on making the game world feel alive and responsive to player choices, enhancing the sense of immersion and consequence.
 
+1. Dynamic Economy System
+2. Evolving Settlements and Factions
+3. Reactive Environment
+4. Emergent Storylines
+5. Resource Management
+6. Consequence-Driven World Events
+  * Dungeon masters should have tools needed to develop major world events that occur as a result of cumulative player action.
+  * Dungeon masters should have some kind of "story-manager" that they can add events to to create more fluidly occurring events like natural disasters, invasions, et al. This leans more on the human game master element and less on the procedural generation aspect. This would allow dungeon masters a framework to impact the economy and other systems without the concern of directly unbalancing things based on whim.
+  * Systems that allow player choices and actions to be chronicled and recorded allow for long-term side effects based on the activity of players. This could mean a "Legends System" that allows a DM to record public player actions to impact rumors. A "Rumor" system could, for example, also be made to allow DMs to change NPC chatter and respond to players more fluidly.
 ## Pillar 5: Creative Freedom and Experimentation
 
 This pillar emphasizes designing systems that encourage players to think outside the box, create unique character concepts, and explore non-traditional roles and playstyles. It moves away from rigid class structures or predefined character archetypes, instead promoting a more fluid and diverse approach to character creation and development.
