@@ -44,7 +44,6 @@ Focus on creating systems and mechanics that enhance the narrative experience an
 
 ### 1. Dynamic Narrative Systems
 - Implement an adaptive story engine that reacts to player choices and actions
-- Create branching storylines that allow for multiple outcomes based on player decisions
 - Design a system for emergent narratives that arise from player interactions and world events
 
 ### 2. Character-Driven Plot Progression
