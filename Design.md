@@ -54,7 +54,7 @@ Design systems that encourage player interaction, collaboration, and shared expe
 
 Create mechanics that reinforce the idea of a living, breathing world that evolves with player actions. This pillar focuses on making the game world feel alive and responsive to player choices, enhancing the sense of immersion and consequence.
 
-## Pillar 5 
+## Pillar 5: Creative Freedom and Experimentation
 
 This pillar emphasizes designing systems that encourage players to think outside the box, create unique character concepts, and explore non-traditional roles and playstyles. It moves away from rigid class structures or predefined character archetypes, instead promoting a more fluid and diverse approach to character creation and development.
 
