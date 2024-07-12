@@ -50,6 +50,34 @@ Provide tools and systems that allow players to explore and refine their charact
 
 Design systems that encourage player interaction, collaboration, and shared experiences. This pillar supports the idea of building a strong community within the game world, where player actions and choices have meaningful impacts on the server's evolving narrative.
 
+1. Skill System
+  * Allow skills to affect non-combat scenarios
+  * Allow for skill synergies and combinations that encourage creative character builds
+  * Allow skills to impact specializations
+2. Adaptive Specializations ("Jobs")
+  * Design a system where characters can specialize in particular areas based on their experiences and actions in the game world
+  * Allow for multiple specializations that can be developed simultaneously
+  * Implement a way for characters to shift or adjust their specializations over time
+3. Experience-Driven Growth (Independent of NWN experience points)
+  * Create a system where characters gain specific experience based on their actions and interactions in the world. This can replace DC items and other trivial things to encourage interaction between dungeon masters and players.
+  * Implement a method for characters to learn new abilities or improve existing ones through in-game experiences and mentorship
+  * Design quests or challenges that unlock unique character development options
+4. Narrative-Linked Progression
+  * Potentially develop a system where character progression is tied to personal story arcs and achievements.
+  * Allow for character-defining moments that grant unique abilities (even if only cosmetic) or traits
+  * Implement a way for players to set and work towards long-term character goals to allow players a clearer trajectory
+5. Multiclassing and Capstones
+  * Improve multiclass synergy where needed
+  * Implement a system that rewards characters for developing diverse skill sets and focused skill sets alike
+6. Character Respecialization (Rebuilds)
+  * Develop a system that allows characters to respec or retrain certain aspects of their build
+  * Implement this in a way that fits with the game's narrative (e.g., through specific quests or life-changing events)
+  * Balance this feature to maintain character identity while allowing for adaptation
+7. Trait and Flaw System
+  * Create a system of character traits and flaws that impact gameplay and roleplaying
+  * Allow these traits to evolve based on character experiences and player choices
+  * Implement ways for traits to provide both benefits and challenges to encourage dynamic character development
+
 ## Pillar 4: Persistent World Dynamics
 
 Create mechanics that reinforce the idea of a living, breathing world that evolves with player actions. This pillar focuses on making the game world feel alive and responsive to player choices, enhancing the sense of immersion and consequence.
