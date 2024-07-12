@@ -42,13 +42,54 @@ Some design pillars have been identified. These can be modified, added to, or ch
 
 Focus on creating systems and mechanics that enhance the narrative experience and allow players to craft and live out their character's stories. This pillar emphasizes the importance of roleplaying and character development over pure mechanical progression.
 
-## Pillar 2: Flexible Character Development
-
-Provide tools and systems that allow players to explore and refine their character concepts over time. This pillar emphasizes the importance of adaptability in character growth, allowing players to adjust their paths based on in-game experiences and interactions.
-
-## Pillar 3: Community-Driven Progression
+## Pillar 2: Community-Driven Progression
 
 Design systems that encourage player interaction, collaboration, and shared experiences. This pillar supports the idea of building a strong community within the game world, where player actions and choices have meaningful impacts on the server's evolving narrative.
+## 1. Collaborative Achievements
+- Implement server-wide or faction-based goals that require collective effort
+- Create a system where group achievements unlock new content or features for all players
+- Design challenges that encourage players to work together across different character types and skill levels
+
+## 2. Social Influence System
+- Develop a reputation or influence system that reflects a character's standing in various communities
+- Allow players to gain unique abilities or access based on their social connections and reputation
+- Implement a system where player interactions can shape the social landscape of the game world
+
+## 3. Mentorship and Knowledge Sharing
+- Create mechanics for experienced players to take on mentor roles for newer characters
+- Implement a system where teaching or assisting others provides tangible benefits to both parties
+- Design quest lines or events that require diverse groups to succeed
+
+## 4. Community Resource Management
+- Develop systems for players to collectively manage and improve shared resources (e.g., towns, guilds)
+- Create interdependent roles within communities that encourage specialization and cooperation
+- Implement projects that require diverse skills and resources from multiple players
+
+## 5. Dynamic Faction System
+- Design a flexible faction system where player-created groups can form, evolve, and compete
+- Implement mechanics for inter-faction diplomacy, alliances, and conflicts
+- Create a system where faction actions and decisions impact the game world
+
+## 6. Collaborative Crafting and Research
+- Develop systems that encourage players to work together on complex crafting or research projects
+- Implement shared progression in crafting or magical research that benefits entire communities
+- Create interdependencies in resource gathering and processing to foster economic cooperation
+
+## 7. Community-Driven Narratives
+- Design tools for players to collectively shape and progress server-wide storylines
+- Implement a system where player-driven events can become part of the game's lore
+- Create mechanics for players to propose and vote on future content or world changes
+
+## Key Differences from Pillar 3: Flexible Character Development
+
+- **Focus**: Group vs. Individual
+- **Goals**: Shared vs. Personal
+- **Emphasis**: Social Dynamics vs. Character Mechanics
+- **Impact**: World Impact vs. Personal Growth
+
+## Pillar 3: Flexible Character Development
+
+Provide tools and systems that allow players to explore and refine their character concepts over time. This pillar emphasizes the importance of adaptability in character growth, allowing players to adjust their paths based on in-game experiences and interactions.
 
 1. Skill System
   * Allow skills to affect non-combat scenarios
